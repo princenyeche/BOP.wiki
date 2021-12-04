@@ -2,7 +2,7 @@
 If you've encountered a problem within signing in while using the right password and username. There are two possibilities that could be the cause
 * You do not have cookies enabled on your Browser. If you do not enable cookies, the app will be unable to work. We rely on setting a session for each user and thus cookies are required for the proper function of the app. The cookie expires the instant you close the tab of that browser window.
 
-* You're not use all lower case letters for your username. The app requires that username be in lower cases. The moment you attempt to login with an upper case in your username, the app will not recognise your user even though the username is correct the way you registered it. A text on the sign in page shows an information that instructs you the user to key in username in small letters.
+* You're not using all lower case letters for your username. The app requires that username be in lower cases. The moment you attempt to login with an upper case in your username, the app will not recognise your user even though the username is correct the way you registered it. A text on the sign in page shows an information that instructs you the user to key in username in small letters.
 
  
 ## Unable to receive verification email?
