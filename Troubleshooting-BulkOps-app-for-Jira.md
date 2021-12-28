@@ -6,7 +6,7 @@ If you've encountered a problem within signing in while using the right password
 
  
 ## Unable to receive verification email?
-* When you register for an account, we send two emails, a welcome and an email verification email. The latter, helps you verify your account, so we are certain that it's an actual user that has created an account within our system. If for some reason (i.e. organisation firewall prevents email delivery) It is advisable that you contact our [support](https://elfapp.website/support) to provide you with our domain name to whitelist.
+* When you register for an account, we send two emails, a welcome and a verification email. The latter, helps you verify your account, so we are certain that it's an actual user that has created an account within our system. If for some reason (i.e. organisation firewall prevents email delivery) It is advisable that you contact our [support](https://elfapp.website/support) to provide you with our domain name to whitelist.
 
 * If you're using o365 as your mail provider, you might want to check if mimecast has blocked our domain based on your configuration. You can get your administrator to contact [mimecast](https://community.mimecast.com/s/contactsupport) to whitelist our domain after contacting our support as above and we've provided you with our domain.
 
