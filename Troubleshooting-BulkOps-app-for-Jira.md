@@ -15,5 +15,8 @@ If you've encountered a problem within signing in while using the right password
 ## Received 500 error after login?
 * At this time, this would be a rare case, the possibility is that you may have entered a wrong or non-existent Atlassian URL as your instance URL. You can navigate to the settings page after the said login and review the URL you've submitted during sign up.
 
+## Received 400 error when deleting users?
+* If the user account has been disabled from the organization level. This means that the user cannot be removed hence a 400 error.
+
 ## Unable to delete my account?
 * If you're unable to delete your account and received a 500 (Internal server error), please wait for a few minutes (e.g. 10 minutes) and try again. Most probably, you've accumulated a lot of record and while deleting it, an error occurred of which a rollback was done. So attempting the same action afterward might alleviate the problem.
