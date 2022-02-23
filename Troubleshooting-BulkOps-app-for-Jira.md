@@ -17,8 +17,8 @@ If you've encountered a problem within signing in while using the right password
 
 ## 500 error upon file upload?
 These are some of the likely scenarios that could cause this problem.
-* Either you are uploading a CSV file that has multiple delimiter between each cell. Ensure that your CSV file has 1-character string as delimiter.
-* Your characters on the CSV files are not UTF-8 encoded. You can ensure that you're building a CSV file that is compatible in UTF-8 by using this text editor https://atom.io to structure your file.
+* Either you are uploading a CSV file that has multiple delimiter between each cell. Ensure that your CSV file has 1-character string as delimiter. If you're uploading an *xlsx* file ensure you use semi-colon because those type of files uses semi-colon as delimiter by default.
+* Your characters on the CSV files are not UTF-8 encoded. You can ensure that you're building a CSV file that is compatible in UTF-8 by using this text editor https://atom.io to structure your file. If you're uploading an *xlsx* file, ensure that when you exported it, it is in UTF-8 character encoding. If not, you will experience this sort of error.
 * You've added a non-identical rows between each column. E.g The bulk delete feature requires 2 columns, however after row 5, your column is 1. At this point, this will result in a 500 error. Ensure that each rows are completely identical to the number of columns the file was structure to. i.e If it is a 2-column CSV file, each row must have 2 values and there should be no blank rows at the end of the file.
 
 ## Received 400 error when deleting users?
