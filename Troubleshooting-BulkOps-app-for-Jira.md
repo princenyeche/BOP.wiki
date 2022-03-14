@@ -21,6 +21,10 @@ These are some of the likely scenarios that could cause this problem.
 * Your characters on the CSV files are not UTF-8 encoded. You can ensure that you're building a CSV file that is compatible in UTF-8 by using this text editor https://atom.io to structure your file. If you're uploading an *xlsx* file, ensure that when you exported it, it is in UTF-8 character encoding. If not, you will experience this sort of error.
 * You've added a non-identical rows between each column. E.g The bulk delete feature requires 2 columns, however after row 5, your column is 1. At this point, this will result in a 500 error. Ensure that each rows are completely identical to the number of columns the file was structure to. i.e If it is a 2-column CSV file, each row must have 2 values and there should be no blank rows at the end of the file.
 
+## Error messages?
+* If you receive an error message on the UI of "There's an incompatible character used on the text in your file" - This means that your file is not encoded or created in UTF-8 character encoding. You have to ensure that your file was created in that character format for the app to read the characters properly.
+
+
 ## Received 400 error when deleting users?
 * If the user account has been disabled from the organization level. This means that the user cannot be removed hence a 400 error.
 
