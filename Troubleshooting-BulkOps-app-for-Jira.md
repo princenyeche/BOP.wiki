@@ -4,6 +4,8 @@ If you've encountered a problem within signing in while using the right password
 
 * You're not using all lower case letters for your username. The app requires that username be in lower cases. The moment you attempt to login with an upper case in your username, the app will not recognise your user even though the username is correct the way you registered it. A text on the sign in page shows an information that instructs you the user to key in username in small letters.
 
+## Unable to sign up?
+* Are you attempting to sign up for an account and the form data is cleared without an error! This happens, because you do not have cookies enabled on your browser. Please enable cookies on your browser, so a session can be created for you to sign up. 
  
 ## Unable to receive verification email?
 * When you register for an account, we send two emails, a welcome and a verification email. The latter, helps you verify your account, so we are certain that it's an actual user that has created an account within our system. If for some reason (i.e. organisation firewall prevents email delivery) It is advisable that you contact our [support](https://elfapp.website/support) to provide you with our domain name to whitelist.
