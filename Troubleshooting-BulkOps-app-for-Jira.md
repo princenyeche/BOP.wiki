@@ -32,3 +32,6 @@ These are some of the likely scenarios that could cause this problem.
 
 ## Unable to delete my account?
 * If you're unable to delete your account and received a 500 (Internal server error), please wait for a few minutes (e.g. 10 minutes) and try again. Most probably, you've accumulated a lot of record and while deleting it, an error occurred of which a rollback was done. So attempting the same action afterward might alleviate the problem.
+
+## Delete my account?
+* Please do not request for your account to be deleted by us. This is a self-serve service, which you need to login yourself and delete your account. We will not take any request to delete your account for any reason.
