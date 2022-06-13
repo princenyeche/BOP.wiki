@@ -35,3 +35,6 @@ These are some of the likely scenarios that could cause this problem.
 
 ## Delete my account?
 * Please do not request for your account to be deleted by us. This is a self-serve service, which you need to login yourself and delete your account. We will not take any request to delete your account for any reason.
+
+## API key not working?
+* Please ensure that you're generating your token from this link on [API key](https://id.atlassian.com/manage-profile/security/api-tokens). Once you do that, the token button should show as active if it's valid.
