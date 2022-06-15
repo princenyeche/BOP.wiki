@@ -38,3 +38,4 @@ These are some of the likely scenarios that could cause this problem.
 
 ## API key not working?
 * Please ensure that you're generating your token from this link on [API key](https://id.atlassian.com/manage-profile/security/api-tokens). Once you do that, the token button should show as active if it's valid.
+* My API token says its "active" but I cannot perform any bulk action. I keep getting 401 status? That happens because for you to use the BulkOps app for Jira effectively, you have to be a site-admin or Jira administrator of your Jira instance. The former being the better option, so you can access all the features and bulk operation capabilities provided by the app.
