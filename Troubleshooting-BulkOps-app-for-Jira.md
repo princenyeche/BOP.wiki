@@ -28,7 +28,7 @@ These are some of the likely scenarios that could cause this problem.
 
 
 ## Received 400 error when deleting users?
-* If the user account has been disabled from the organization level. This means that the user cannot be removed hence a 400 error.
+* If the user account has been disabled from the organization level. This means that the user cannot be removed hence a 400 error. We're also tracking this issue [here](https://github.com/princenyeche/BOP/issues/420) as a fix will be provided when available.
 
 ## Unable to delete my account?
 * If you're unable to delete your account and received a 500 (Internal server error), please wait for a few minutes (e.g. 10 minutes) and try again. Most probably, you've accumulated a lot of record and while deleting it, an error occurred of which a rollback was done. So attempting the same action afterward might alleviate the problem.
