@@ -27,8 +27,13 @@ These are some of the likely scenarios that could cause this problem.
 * If you receive an error message on the UI of "There's an incompatible character used on the text in your file" - This means that your file is not encoded or created in UTF-8 character encoding. You have to ensure that your file was created in that character format for the app to read the characters properly.
 
 
-## Received 400 error when deleting users?
+## Received 400 error 
+### When deleting users?
 * If the user account has been disabled from the organization level. This means that the user cannot be removed hence a 400 error. We're also tracking this issue [here](https://github.com/princenyeche/BOP/issues/420) as a fix will be provided when available.
+### When creating users?
+* If the user account already exist in your instance, creating the user again will return error 400 error as the user already exist and creation isn't really taking place. The error just means that the request was not processed during such action.
+### When adding users to group?
+* If the user already exist in the group, adding the user again won't work and it will throw a 400 error. The reason for the error is because the request is a bad request due to the fact that the user you're trying to add already exist.
 
 ## Unable to delete my account?
 * If you're unable to delete your account and received a 500 (Internal server error), please wait for a few minutes (e.g. 10 minutes) and try again. Most probably, you've accumulated a lot of record and while deleting it, an error occurred of which a rollback was done. So attempting the same action afterward might alleviate the problem.
