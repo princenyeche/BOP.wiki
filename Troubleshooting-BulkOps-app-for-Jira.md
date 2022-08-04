@@ -29,7 +29,7 @@ These are some of the likely scenarios that could cause this problem.
 
 ## Received 400 error 
 ### When deleting users?
-* If the user account has been disabled from the organization level. This means that the user cannot be removed hence a 400 error. We added more reasons to the audit log to show why the user cannot be removed. In most cases, it is due to an active issue that hasn't been closed. Either the user made 1 a comment or is a reporter or assignee of the unclosed issue. If you want to know more about how we tracked this issue, visit this link [here](https://github.com/princenyeche/BOP/issues/420).
+* If the user account has been disabled from the organization level. This means that the user cannot be removed hence a 400 error. We added more reasons to the audit log to show why the user cannot be removed. In most cases, it is due to an active issue that hasn't been closed. Either the user made a comment or is a reporter or assignee of the unclosed issue. If you want to know more about how we tracked this issue, visit this link [here](https://github.com/princenyeche/BOP/issues/420).
 ### When creating users?
 * If the user account already exist in your instance, creating the user again will return error 400 error as the user already exist and creation isn't really taking place. The error just means that the request was not processed during such action.
 ### When adding users to group?
