@@ -48,3 +48,6 @@ These are some of the likely scenarios that could cause this problem.
 
 ## Unable to delete users?
 * When a user cannot be deleted, you can check in the audit log to see additional information about why the user cannot be deleted. In most situations, a user cannot be deleted if they have commented, assigned or reported an issue that has not been resolved. An issue in Jira is considered resolved or closed when it has a resolution value. Therefore, deleting bulk users will show in the audit log why the user cannot be removed. N/B: The [API](https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-users/#api-rest-api-3-user-delete) used for deleting a user is experimental so for the current time, this is how it behaves.
+
+## Deleted user still shows in my directory?
+* The BulkOps app for Jira works only on a *site* level and not on an *organisational* level. Therefore when you delete a user, check the user's directory of the site and not the *managed account* section of your admin hub as both refer to a different user base.
