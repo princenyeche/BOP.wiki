@@ -45,11 +45,12 @@ These are some of the likely scenarios that could cause this problem.
 * Please ensure that you're generating your token from this link on [API key](https://id.atlassian.com/manage-profile/security/api-tokens). Once you do that, the token button should show as active if it's valid.
 * My API token says it's "active" but I cannot perform any bulk action. I keep getting 401 status. That happens because for you to use the BulkOps app for Jira effectively, you have to be a site-admin or Jira administrator of your Jira instance. The former is the better option, so you can access all the features and bulk operation capabilities provided by the app.
 * The API key is correctly generated. However, it shows as "inactive" and you get a 403 error in the audit log rather than a 401 error. Ensure that you've not done any [IP whitelisting](https://support.atlassian.com/security-and-access-policies/docs/specify-ip-addresses-for-product-access/) that may be blocking some of the Atlassian components needed to validate the token.
+* As a final note, make sure that the *email address* that you registered with has the site-admin privilege and that the API token you're generating is for that particular email address and not for another account. Some users make the assumption and generate an API token for a different email account and use it and thus see that the token is inactive. Ensure that you are generating an API token for the email account that you have used to sign up for the *BulkOps app* account.
 
 ## Unable to delete users?
 * When a user cannot be deleted, you can check in the audit log to see additional information about why the user cannot be deleted. In most situations, a user cannot be deleted if they have commented, assigned or reported an issue that has not been resolved. An issue in Jira is considered resolved or closed when it has a resolution value. Therefore, deleting bulk users will show in the audit log why the user cannot be removed. N/B: The [API](https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-users/#api-rest-api-3-user-delete) used for deleting a user is experimental so for the current time, this is how it behaves.
 
-## Deleted user still shows in my directory?
+## Deleted user still show in my directory?
 * The BulkOps app for Jira works only on a *site* level and not on an *organisational* level. Therefore when you delete a user, check the user's directory of the site and not the *managed account* section of your admin hub as both refer to a different user base.
 
 ## ~~Verification email comes without a verification link~~?
