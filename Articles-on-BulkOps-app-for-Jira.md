@@ -13,3 +13,6 @@ These are notable articles that demonstrate the usage of the BulkOps app
 # Bulk Operations for Jira Service Management
 * [Bulk Operations for Jira Service Management](https://community.atlassian.com/t5/Jira-Service-Management-articles/Bulk-Operations-for-Jira-Service-Management/ba-p/1895276)
   * This article explains how as an administrator you can manage your entire Jira Service Management infrastructure using the BulkOps app
+# Is migrating customer users to Atlassian cloud easy? 
+* [Is migrating customer users to Atlassian cloud easy?](https://community.atlassian.com/t5/Jira-Service-Management-articles/Is-migrating-customer-users-to-Atlassian-cloud-easy/ba-p/1898341)
+  * This article expands on the migration of JSM customers to the cloud. Using BulkOps app for Jira makes it easier for administrators to perform such migration efforts.
